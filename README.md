@@ -12,6 +12,9 @@ Tools & Technologies
 - Power Query
 - DAX
 - Microsoft Excel
+- SQL Queries
+- Python Pandas
+  
 
 Key Performance Indicators
 
