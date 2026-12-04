@@ -14,6 +14,7 @@ Tools & Technologies
 - Microsoft Excel
 - SQL Queries
 - Python Pandas
+- Google Colabs
   
 
 Key Performance Indicators
